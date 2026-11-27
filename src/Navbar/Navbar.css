@@ -1,0 +1,56 @@
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 30px;
+    background-color: rgb(237, 215, 176);
+}
+
+.container ul{
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.container ul li {
+    padding: 5px 10px;
+    border-radius: 10px;
+    color: black;
+    transition: all 0.4s ease;
+}
+
+.container ul li a{
+    color: black;
+}
+
+.container ul li:hover{
+    transform: scale(1.2);
+}
+
+.container .left-section h1 a {
+    color: black;
+}
+
+.container .right-section {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.container .right-section button{
+    padding: 10px 10px;
+    background-color: black;
+    color: rgb(237, 215, 176);
+    border-radius: 20px;
+    border: 2px solid black;
+    font-size: 18px;
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+
+.container .right-section button:hover{
+    background-color: rgb(237, 215, 176);
+    border-color: black;
+    color: black;
+}
