@@ -1,5 +1,5 @@
 import Navbar from "./Navbar/Navbar"
-import { Analytics } from "@vercel/analytics/next"
+import { Analytics } from "@vercel/analytics/react";
 
 const App = () => {
   return (
